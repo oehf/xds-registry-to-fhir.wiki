@@ -1,5 +1,5 @@
 # Deployment options
-The XDS-registry-to-fhir app is packaged as a single jar, containing a Tomcat runtime. To simplify the whole setup, the app is packaged with a JAVA runtime in a docker container and published to:
+The XDS-registry-to-fhir app is packaged as a single jar, containing a [Tomcat](https://tomcat.apache.org/) runtime. To simplify the whole setup, the app is packaged with a JAVA runtime in a docker container and published to:
 https://hub.docker.com/r/thopap/xds-registry-to-fhir
 
 # Application configuration properties
