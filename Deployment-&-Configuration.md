@@ -14,3 +14,6 @@ The following application properties can be used to adjust the application behav
 | fhir.server.profile.bootstrap <br> (FHIR_SERVER_PROFILE_BOOTSTRAP) | If `true`, server will upload MHD relevant resources (StructureDefinition) to the FHIR server to allow validation. | false |
 | xds.repositoryEndpoint.\<OID\> <br> (XDS_REPOSITORY_ENDPOINT_<br><OID_with_underscore>) | For each connected XDS Repository, there must be a configuration which Map the repsitory OID to a http Endpoint pattern, where some remote client can get the binary content. The URL should contain a placeholder `$documentUniqueId` which will be filled by this xds-fhir server. | http://gazelle/binary2/$documentUniqueId |
 | xds.unknownRepositoryId <br> XDS_UNKNOWN_REPOSITORY_ID | In case the FHIR DocumentReference contain a http endpoint that can not be mapped to on of the configured repostories, use this a fallback. | 2.999.1.2.3 |
+| ipf.atna.auditEnabled <br> (IPF_ATNA_AUDIT_ENABLED)   | Enable ATNA audit. | true |
+| ipf.atna.mock.enabled <br> (IPF_ATNA_MOCK_ENABLED)   | Enable ATNA mock actuator endpoint (exposed on /actuator/atna) <br> Disable Mock to send ATNA event to a "real" ATNA server. | true |
+| ipf.atna.mock.recent <br> (IPF_ATNA_AUDIT_RECENT)   | Limit the number ATNA message to the most recent "n". | 20 |
