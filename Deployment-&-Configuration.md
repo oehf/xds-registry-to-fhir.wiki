@@ -18,4 +18,4 @@ The following application properties can be used to adjust the application behav
 | ipf.atna.mock.enabled <br> (IPF_ATNA_MOCK_ENABLED)   | Enable ATNA mock actuator endpoint (exposed on /actuator/atna) <br> Disable Mock to send ATNA event to a "real" ATNA server. | true |
 | ipf.atna.mock.recent <br> (IPF_ATNA_AUDIT_RECENT)   | Limit the number ATNA message to the most recent "n". | 20 |
 | xds.xua.enabled <br> (XDS_XUA_ENABLED)  | Enable the enforcement of SAML token's within the request. | false |
-| xds.xua.trusted-identity-provider-certificates <br> (XDS_XUA_TRUSTED_IDENTITY_PROVIDER_CERTIFICATES)  | If XUA enforcement is enabled, <br>you have to configure the path the trusted CA (pem file format). | <empty> |
+| xds.xua.trusted-identity-provider-certificates <br> (XDS_XUA_TRUSTED_IDENTITY_<br>PROVIDER_CERTIFICATES)  | If XUA enforcement is enabled, <br>you have to configure the path the trusted CA (pem file format). | <empty> |
